@@ -1,0 +1,12 @@
+node_modules
+dist
+.cache
+.scrape-cache
+*.log
+*.tsbuildinfo
+.DS_Store
+.env
+
+# Scraped data — fetch it yourself with `npm run discover && npm run scrape`
+data/
+public/data.json
